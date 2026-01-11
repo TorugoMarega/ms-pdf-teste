@@ -1,3 +1,5 @@
 spring:
   application:
     name: ms-pdf-teste
+    apryse:
+      license-key=: COLE_SUA_LICENCA_AQUI
